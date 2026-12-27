@@ -2146,3 +2146,6 @@ body { overflow-x: clip; }
 
 /* Imagen de la noticia 15 en la tarjeta del inicio */
 .noticia__img--15 { background-image: url("../assets/noticias/noticia-15.jpg"); }
+
+/* Imagen de la noticia 16 en la tarjeta del inicio */
+.noticia__img--16 { background-image: url("../assets/noticias/noticia-16.jpg"); }

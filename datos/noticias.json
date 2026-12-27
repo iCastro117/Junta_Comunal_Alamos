@@ -277,6 +277,28 @@
       ],
       "pagina": "noticia-15.html",
       "requierePago": false
+    },
+    {
+      "id": 16,
+      "slug": "novena-navidena",
+      "titulo": "Así se vivió la Novena Navideña",
+      "categoria": "comunidad",
+      "fecha": "2026-12-17",
+      "fechaTexto": "17 de diciembre",
+      "resumen": "Compartimos la Novena Navideña en la sede comunal con la Vicepresidencia y los afiliados de la JAC.",
+      "detalle": "Fotos de la noche de novena en familia.",
+      "imagenes": [
+        "assets/noticias/noticia-16.jpg",
+        "assets/ConocerMas/noticia16.1.jpg",
+        "assets/ConocerMas/noticia16.2.jpg",
+        "assets/ConocerMas/noticia16.3.jpg",
+        "assets/ConocerMas/noticia16.4.jpg",
+        "assets/ConocerMas/noticia16.5.jpg",
+        "assets/ConocerMas/noticia16.6.jpg",
+        "assets/ConocerMas/noticia16.7.jpg"
+      ],
+      "pagina": "noticia-16.html",
+      "requierePago": false
     }
   ],
   "pagos": [
