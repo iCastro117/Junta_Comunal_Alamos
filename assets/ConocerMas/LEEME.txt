@@ -9,6 +9,7 @@ Fotos extra de las galerias de las paginas de noticia.
   noticia8.1 a 8.4     -> noticia-8.html (Dia de los Ninos)
   noticia11.1 a 11.18  -> noticia-11.html (Viejoteca, como se vivio)
   noticia12.1 a 12.3   -> noticia-12.html (Dia de la Accion Comunal)
+  noticia15.1 a 15.7   -> noticia-15.html (Entrega de regalos navidenos)
 
 SIN USAR:
   noticia6.4.jpg -> afiche viejo del Taller Navideno, dice "NOVIEMBRE 3".

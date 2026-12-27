@@ -255,6 +255,28 @@
       ],
       "pagina": "noticia-14.html",
       "requierePago": false
+    },
+    {
+      "id": 15,
+      "slug": "entrega-de-regalos-navidenos",
+      "titulo": "Entrega de regalos navideños para los niños",
+      "categoria": "comunidad",
+      "fecha": "2026-12-26",
+      "fechaTexto": "26 de diciembre",
+      "resumen": "La JAC Los Álamos entregó los regalos de Navidad a los niños y niñas de nuestros afiliados y del barrio.",
+      "detalle": "Fotos de la entrega en el Salón Comunal.",
+      "imagenes": [
+        "assets/noticias/noticia-15.jpg",
+        "assets/ConocerMas/noticia15.1.jpg",
+        "assets/ConocerMas/noticia15.2.jpg",
+        "assets/ConocerMas/noticia15.3.jpg",
+        "assets/ConocerMas/noticia15.4.jpg",
+        "assets/ConocerMas/noticia15.5.jpg",
+        "assets/ConocerMas/noticia15.6.jpg",
+        "assets/ConocerMas/noticia15.7.jpg"
+      ],
+      "pagina": "noticia-15.html",
+      "requierePago": false
     }
   ],
   "pagos": [
